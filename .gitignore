@@ -1,0 +1,21 @@
+# Кэш Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Виртуальные окружения
+.venv/
+env/
+venv/
+
+# Файлы баз данных SQLite
+*.db
+*.sqlite3
+
+# Настройки IDE и редакторов
+.idea/
+.vscode/
+
+# Системные файлы
+.DS_Store
+EOF
