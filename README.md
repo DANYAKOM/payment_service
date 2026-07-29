@@ -32,3 +32,17 @@
 
 ```bash
 docker compose up --build
+
+## 1. Создаём операцию
+curl -X POST http://localhost:8080/operations \
+  -H "Content-Type: application/json" \
+  -d '{"operationId": "op-test-1", "amount": "500.00", "currency": "RUB", "description": "Тест"}'
+
+## 2. Отправляем провайдеру
+curl -X POST http://localhost:8080/operations/op-test-1/submit
+
+## 3. Проверяем статус операции
+curl http://localhost:8080/operations/op-test-1
+
+## 4. Проверяем историю событий
+curl http://localhost:8080/operations/op-test-1/events
